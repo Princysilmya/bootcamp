@@ -25,6 +25,25 @@ let changeimg=()=>{
     document.getElementById("desc").innerText = descs[i];
     i++;
 };
+const img = document.getElementsByClassName('img');
+console.log(img);
+i=0;
+let next=()=>{
+    img[i].classList.remove('active');
+    i++;
+    if (i==arr.length)
+    {
+        i=0;
+    }
+
+    if(i==arr.length)
+    {
+        i=0;
+    }
+    img[i].classList.add('active');
+}
+
+
 
 let changeimgback = ()=>{
     if(i==0){

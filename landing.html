@@ -20,13 +20,15 @@
             padding-top: 450px;
             cursor: pointer;
             transition: transform 0.3s ease, opacity 0.3s ease;
+            opacity: 0.5;
         }
 
         .mini img:hover{
             transform: scale(1.1);
             opacity: 1;
-            
-
+        }
+        .mini .active{
+            opacity: 1;
         }
 
 
@@ -34,29 +36,7 @@
             padding-left:70%;
         }
 
-        .arrow{
-            position: absolute;
-            top: 50%;
-            width: 96%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 20px;
-            transform: translatey(-10%);
-
-        }
         
-        .arrow img{
-            height: 40px;
-            width: 40px;
-            cursor: pointer;
-            filter: invert(100%);
-            
-        }
-        #arrow1{
-            transform: rotate(180deg);
-            
-        }
 
         .Textover{
             position: absolute;
@@ -144,17 +124,153 @@
             opacity: 1;
             transform: translateX(0);
         }
+
+        a{
+            text-decoration: none;
+            color: inherit;
+        }
+        .event-section{
+            background: #fff;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .event-rows{
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+        }
+
+        .event-cards{
+            flex: 0 0 auto;
+            width: 180px;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #eee;
+            cursor: pointer;
+            text-align: center;
+        }
+        
+        .event-cards img{
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+        }
+        .event-cards p{
+            color: #333;
+            margin: 8px 0;
+            font-weight: bold;
+        }
+
+        .premiere-section{
+            background: #1e2235;
+            padding: 30px 20px;
+        }
+
+        .premiere-header{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .premiere-header h2{
+            margin: 0;
+            font-size: 22px;
+            color: white;
+        }
+
+        .premiere-cards{
+            display: flex;
+            gap: 120px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+        }
+        .movie-card{
+            flex: 0 0 auto;
+            width: 200px;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #2e3350;
+            text-align: center;
+            cursor: pointer;
+        }        
+
+        .movie-card img{
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+        }
+
+        .movie-card p{
+            margin: 8px 0;
+            font-size: 14px;
+            color: white;
+        }
+
+        .event-rows::-webkit-scrollbar,
+        .premiere-cards::-webkit-scrollbar{
+            display: none;
+        }
+        .footer{
+            background: rgb(30, 30, 47);
+            color:rgb(187, 187, 187);
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        .footer-top{
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            margin-bottom: 30px;
+        }
+
+        .footer-box{
+            text-align: center;
+            color: rgb(255, 255, 255,);
+        }
+
+        .footer-box i{
+                font-size: 24px;
+                margin-bottom: 10px;
+                display: block;
+        }
+
+        .footer-links{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .footer-column{
+            min-width: 180px;
+        }
+
+        .footer-column h4{
+            color: rgb(255, 255, 255,);
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .footer-column p a {
+            text-decoration: none;
+            color: rgb(187, 187, 187);
+            margin: 0 5px;
+        }
+
+        .footer-column p a:hover{
+            color: rgb(255, 76, 104);
+        }
+
+
+
     </style>
 </head>
 <body>
     <div id="container">
-
-        <div class="arrow">
-            <img onclick="changeimgback()"id="arrow1" src="arrow 5.jpg" alt="Loading">
-            <img onclick="changeimg()"id="arrow2" src="arrow 5.jpg" alt="Loading">
-        </div>
         <div class="mini">
-            <img src="img 1.jpg"onclick="showImage(0)" alt="Loading">
+            <img class="img active" src="img 1.jpg"onclick="showImage(0)" alt="Loading">
             <img src="img2.jpg" onclick="showImage(1)"alt="Loading">
             <img src="img 3.jpg"onclick="showImage(2) "alt="Loading">
             <img src="img 4.jpg"onclick="showImage(3) "alt="Loading">
@@ -217,6 +333,111 @@
         <span class="tooltip">My Space</span>
         </div>
     </div>
+    <div class="event-section">
+        <h2 style="color: #111;">The best of live Events</h2>
+        <div class="event-rows">
+            <div class="event-card">
+                <img src="white pic 1.avif" alt="comedy">
+                <p>Comedy Shows</p>
+            </div>
+            <div class="event-card">
+                <img src="white pic 2.avif" alt="Park">
+                <p>Amusement Shows</p>
+            </div>
+            <div class="event-card">
+                <img src="white pic 3.avif" alt="Theatre">
+                <p>Theatre Shows</p>
+            </div>
+            <div class="event-card">
+                <img src="white pic 4.avif" alt="Kids">
+                <p>Kids</p>
+            </div>
+            <div class="event-card">
+                <img src="white pic 5.avif" alt="Adventure">
+                <p>Adventure & Fun</p>
+            </div>
+        </div>
+        </div>
+    </div>
+   <div class="premiere-section">
+    <div class="premiere-header">
+        <span style="font-size: 24px;">▶</span>
+        <h2>Premiere - watch new movies at home,every Friday</h2>
+    </div>
+    <div class="premiere-cards">
+        <div class="movie-card">
+            <img src="blue pic 1.avif" alt="Movie 1">
+            <p>Megan 2.0</p>
+        </div>
+        <div class="movie-card">
+            <img src="blue pic 2.avif" alt="Movie 2">
+            <p>Jurassic World</p>
+        </div>
+        <div class="movie-card">
+            <img src="blue pic 3.avif" alt="Movie 3">
+            <p>Sir</p>
+        </div>
+        <div class="movie-card">
+            <img src="blue pic 4.avif" alt="Movie 4">
+            <p>28 years later</p>
+        </div>
+        <div class="movie-card">
+            <img src="blue pic 5.avif" alt="Movie 5">
+            <p>Materialists</p>
+        </div>
+        <div class="movie-card">
+            <img src="blue pic 6.avif" alt="Movie 5">
+            <p>Way Home</p>
+        </div>
+        <div class="movie-card">
+            <img src="blue pic 7.avif" alt="Movie 5">
+            <p>Drive</p>
+        </div>
+    </div>
+   </div>
+   <footer class="footer">
+    <div class="footer-top">
+        <div class="footer-box">
+            <i class="fa-solid fa-headset"></i>
+            <p>24/7 Customer Care</p>
+        </div>
+        <div class="footer-box">
+             <i class="fa-solid fa-ticket"></i>
+             <p>Resend Booking Conformation</p>
+        </div>
+        <div class="footer-box">
+            <i class="fa-solid fa-envelope"></i>
+            <p>Subscribe to the Newsletter</p>
+        </div>
+    </div>
+    <div class="footer-links">
+        <div class="footer-column">
+            <h4>Movies now showing</h4>
+            <p><a href="#">War 2</a> | <a href="#">Coolie</a> | <a href="#">Saiyaara</a></p>
+        </div>
+    </div>
+    <div class="footer-column">
+      <h4>Upcoming Movies</h4>
+      <p><a href="#">The Case Diary</a> | <a href="#">Love Matteru</a> | <a href="#">Indra</a></p>
+    </div>
+
+    <div class="footer-column">
+      <h4>Movies by Genre</h4>
+      <p><a href="#">Drama</a> | <a href="#">Action</a> | <a href="#">Comedy</a> | <a href="#">Horror</a></p>
+    </div>
+
+    <div class="footer-column">
+      <h4>Sports Events</h4>
+      <p><a href="#">Running</a> | <a href="#">Kabaddi</a> | <a href="#">Cricket</a> | <a href="#">Horse Race</a></p>
+    </div>
+
+    <div class="footer-column">
+      <h4>Events in Top Cities</h4>
+      <p><a href="#">Mumbai</a> | <a href="#">Delhi</a> | <a href="#">Chennai</a> | <a href="#">Bengaluru</a></p>
+    </div>
+  </div>
+   </footer>
+
     <script src="land.js">
 
     </script>
