@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        #container{
+            background-image: url(pic\ bg.jpg);
+            height: 100vh;
+            width: 100%;
+            background-size: cover;
+            transition: background-image 0.6s ease-in-out;
+            
+        }
+        .mini img{
+            height: 60px;
+            width: 100px;
+            padding-top: 450px;
+            cursor: pointer;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        .mini img:hover{
+            transform: scale(1.1);
+            opacity: 1;
+            
+
+        }
+
+
+        .mini{
+            padding-left:70%;
+        }
+
+        .arrow{
+            position: absolute;
+            top: 50%;
+            width: 96%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            transform: translatey(-10%);
+
+        }
+        
+        .arrow img{
+            height: 40px;
+            width: 40px;
+            cursor: pointer;
+            filter: invert(100%);
+            
+        }
+        #arrow1{
+            transform: rotate(180deg);
+            
+        }
+
+        .Textover{
+            position: absolute;
+            top: 40%;
+            left:10%;
+            color: white;
+            max-width: 400px;
+        }
+
+        .Textover h1{
+            font-size: 2rem;
+            margin: 0 0 10px;
+        }
+
+        .Textover p{
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        .sideicons{
+            position: absolute;
+            top: 50%;
+            left: 20px;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .sideicons i {
+            font-size: 15px;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.2 ease, color 0.2s ease;
+        }
+
+        .sideicons i :hover{
+            transform: scale(1.2);
+            
+        }
+       
+        .sideicons{
+            position: absolute;
+            top: 50%;
+            left: 20px;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .icon{
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        
+        .icon i{
+            font-size: 24px;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+        .icon i:hover{
+            transform: scale(1.2);
+            
+        }
+
+        /*Tooltip text*/
+        .tooltip{
+            position: absolute;
+            left: 40px;
+            background: rgba(red, green, blue, alpha);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-size: 14px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            transform: translateX(-10px);
+        }
+
+        .icon:hover .tooltip{
+            opacity: 1;
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+
+        <div class="arrow">
+            <img onclick="changeimgback()"id="arrow1" src="arrow 5.jpg" alt="Loading">
+            <img onclick="changeimg()"id="arrow2" src="arrow 5.jpg" alt="Loading">
+        </div>
+        <div class="mini">
+            <img src="img 1.jpg"onclick="showImage(0)" alt="Loading">
+            <img src="img2.jpg" onclick="showImage(1)"alt="Loading">
+            <img src="img 3.jpg"onclick="showImage(2) "alt="Loading">
+            <img src="img 4.jpg"onclick="showImage(3) "alt="Loading">
+            
+        </div>
+
+    </div>
+    <div class="Textover">
+        <h1 id="title"></h1>
+        <P id="desc"></P>
+    </div>
+
+    <div class="sideicons">
+
+        <div class="icon">
+            <a href="https://www.hotstar.com/in/home">
+        <i class="fa-solid fa-house"></i>
+        <span class="tooltip">Home</span>
+        </div>
+
+        <div class="icon">
+            <a href="https://www.hotstar.com/in/explore">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span class="tooltip">Search</span>
+        </div>
+
+        <div class="icon">
+            <a href="https://www.hotstar.com/in/shows">
+        <i class="fa-solid fa-tv"></i>
+        <span class="tooltip">Tv</span>
+        </div>
+
+        <div class="icon">
+            <a href="https://www.hotstar.com/in/movies">
+        <i class="fa-solid fa-film"></i>
+        <span class="tooltip">Movies</span>
+        </div>
+
+        <div class="icon">
+            <a href="https://www.hotstar.com/in/sports">
+        <i class="fa-solid fa-person-running"></i>
+        <span class="tooltip">Sports</span>
+        </div>
+
+        <div class="icon">
+            <a href="https://www.hotstar.com/in/creators">
+        <i class="fa-solid fa-video"></i>
+        <span class="tooltip">Sparks</span>
+        </div>
+
+        <div class="icon">
+            <a href="https://www.hotstar.com/in/categories">
+        <i class="fa-solid fa-list"></i>
+        <span class="tooltip">Categories</span>
+        </div>
+
+        <div class="icon">
+            <a href="https://www.hotstar.com/in/mypage">
+        <i class="fa-solid fa-user"></i>
+        <span class="tooltip">My Space</span>
+        </div>
+    </div>
+    <script src="land.js">
+
+    </script>
+</body>
+</html>
